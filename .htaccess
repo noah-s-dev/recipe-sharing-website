@@ -1,0 +1,14 @@
+# Recipe Sharing Website - Minimal Configuration
+
+# Enable URL rewriting
+RewriteEngine On
+
+# Basic directory listing (for development)
+Options +Indexes
+
+# Allow access to all files
+<Files "*">
+    Order allow,deny
+    Allow from all
+</Files>
+
